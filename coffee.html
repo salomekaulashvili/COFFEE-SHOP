@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Coffee | Velvet Coffee</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="index.html" class="logo">
+                VELVET<span>COFFEE</span>
+            </a>
+
+            <nav class="nav" id="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html" aria-current="page">Our Coffee</a></li>
+                    <li><a href="offer.html">Special Offer</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger" type="button"
+                    aria-label="Open menu"
+                    aria-expanded="false"
+                    aria-controls="main-nav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="coffee-page-hero">
+            <div class="container">
+
+                <p>FRESHLY BREWED WITH LOVE</p>
+
+                <h1>Find Your Perfect <span>Cup.</span></h1>
+
+                <div>
+                    Your favorite coffee, made just the way you like it.
+                </div>
+
+            </div>
+        </section>
+
+        <section class="coffee-section" id="menu">
+
+            <div class="container">
+
+                <div class="coffee-heading">
+
+                    <p>MADE WITH LOVE</p>
+
+                    <h2>Discover Our <span>Coffee.</span></h2>
+
+                    <div class="coffee-description">
+                        Choose your favorite and make it your own.
+                    </div>
+
+                </div>
+
+                <div class="coffee-grid">
+
+                    <article class="coffee-card">
+
+                        <img src="images/espresso.png" alt="Espresso">
+
+                        <div class="coffee-info">
+
+                            <h3>Espresso</h3>
+
+                            <p>
+                                Rich, bold and perfectly balanced.
+                                A timeless classic.
+                            </p>
+
+                            <span class="coffee-price">$3.50</span>
+
+                            <a href="#espresso-order"
+                               class="coffee-order-btn"
+                               aria-label="Customize Espresso">
+                                Customize
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="coffee-card">
+
+                        <img src="images/cappuccino.png" alt="Cappuccino">
+
+                        <div class="coffee-info">
+
+                            <h3>Cappuccino</h3>
+
+                            <p>
+                                Smooth espresso topped with
+                                soft and creamy milk foam.
+                            </p>
+
+                            <span class="coffee-price">$4.50</span>
+
+                            <a href="#cappuccino-order"
+                               class="coffee-order-btn"
+                               aria-label="Customize Cappuccino">
+                                Customize
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="coffee-card">
+
+                        <img src="images/latte.png" alt="Latte">
+
+                        <div class="coffee-info">
+
+                            <h3>Latte</h3>
+
+                            <p>
+                                A delicate blend of espresso
+                                and silky steamed milk.
+                            </p>
+
+                            <span class="coffee-price">$4.80</span>
+
+                            <a href="#latte-order"
+                               class="coffee-order-btn"
+                               aria-label="Customize Latte">
+                                Customize
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                    <article class="coffee-card">
+
+                        <img src="images/mocha.png" alt="Mocha">
+
+                        <div class="coffee-info">
+
+                            <h3>Mocha</h3>
+
+                            <p>
+                                A delicious combination of coffee
+                                and rich chocolate.
+                            </p>
+
+                            <span class="coffee-price">$5.20</span>
+
+                            <a href="#mocha-order"
+                               class="coffee-order-btn"
+                               aria-label="Customize Mocha">
+                                Customize
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-note">
+
+            <div class="container">
+
+                <p>YOUR COFFEE, YOUR RULES</p>
+
+                <h2>Made Especially <span>For You.</span></h2>
+
+                <div>
+                    From your favorite milk to the perfect amount of sweetness,
+                    every little detail matters.
+                </div>
+
+                <a href="offer.html">Explore Special Offer</a>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-modal" id="espresso-order">
+
+            <a href="#menu" class="modal-overlay"
+               aria-label="Close order"></a>
+
+            <div class="modal-content">
+
+                <a href="#menu" class="modal-close"
+                   aria-label="Close order">&times;</a>
+
+                <div class="modal-heading">
+
+                    <img src="images/espresso.png" alt="Espresso">
+
+                    <div>
+                        <p>MAKE IT YOUR WAY</p>
+                        <h2>Espresso</h2>
+                        <span>$3.50</span>
+                    </div>
+
+                </div>
+
+                <form class="order-form">
+
+                    <fieldset>
+
+                        <legend>Cup Size</legend>
+
+                        <div class="size-options">
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="small">
+                                <span>Small</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="medium" checked>
+                                <span>Medium</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="large">
+                                <span>Large</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <label for="espresso-milk">Milk Type</label>
+
+                    <select id="espresso-milk" name="milk">
+                        <option>No Milk</option>
+                        <option>Whole Milk</option>
+                        <option>Lactose-Free Milk</option>
+                        <option>Oat Milk</option>
+                        <option>Almond Milk</option>
+                        <option>Soy Milk</option>
+                    </select>
+
+                    <label for="espresso-sugar">Sugar Type</label>
+
+                    <select id="espresso-sugar" name="sugar">
+                        <option>No Sugar</option>
+                        <option>White Sugar</option>
+                        <option>Brown Sugar</option>
+                        <option>Sweetener</option>
+                    </select>
+
+                    <fieldset>
+
+                        <legend>Sugar Quantity</legend>
+
+                        <div class="sugar-options">
+
+                            <label>
+                                <input type="radio" name="quantity" value="0" checked>
+                                <span>0</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="1">
+                                <span>1</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="2">
+                                <span>2</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="3">
+                                <span>3</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="4">
+                                <span>4</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <a href="#cart-preview" class="add-cart">
+                        Add to Cart — $3.50
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-modal" id="cappuccino-order">
+
+            <a href="#menu" class="modal-overlay"
+               aria-label="Close order"></a>
+
+            <div class="modal-content">
+
+                <a href="#menu" class="modal-close"
+                   aria-label="Close order">&times;</a>
+
+                <div class="modal-heading">
+
+                    <img src="images/cappuccino.png" alt="Cappuccino">
+
+                    <div>
+                        <p>MAKE IT YOUR WAY</p>
+                        <h2>Cappuccino</h2>
+                        <span>$4.50</span>
+                    </div>
+
+                </div>
+
+                <form class="order-form">
+
+                    <fieldset>
+
+                        <legend>Cup Size</legend>
+
+                        <div class="size-options">
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="small">
+                                <span>Small</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="medium" checked>
+                                <span>Medium</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="large">
+                                <span>Large</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <label for="cappuccino-milk">Milk Type</label>
+
+                    <select id="cappuccino-milk" name="milk">
+                        <option>Whole Milk</option>
+                        <option>Lactose-Free Milk</option>
+                        <option>Oat Milk</option>
+                        <option>Almond Milk</option>
+                        <option>Soy Milk</option>
+                        <option>No Milk</option>
+                    </select>
+
+                    <label for="cappuccino-sugar">Sugar Type</label>
+
+                    <select id="cappuccino-sugar" name="sugar">
+                        <option>No Sugar</option>
+                        <option>White Sugar</option>
+                        <option>Brown Sugar</option>
+                        <option>Sweetener</option>
+                    </select>
+
+                    <fieldset>
+
+                        <legend>Sugar Quantity</legend>
+
+                        <div class="sugar-options">
+
+                            <label>
+                                <input type="radio" name="quantity" value="0" checked>
+                                <span>0</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="1">
+                                <span>1</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="2">
+                                <span>2</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="3">
+                                <span>3</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="4">
+                                <span>4</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <a href="#cart-preview" class="add-cart">
+                        Add to Cart — $4.50
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-modal" id="latte-order">
+
+            <a href="#menu" class="modal-overlay"
+               aria-label="Close order"></a>
+
+            <div class="modal-content">
+
+                <a href="#menu" class="modal-close"
+                   aria-label="Close order">&times;</a>
+
+                <div class="modal-heading">
+
+                    <img src="images/latte.png" alt="Latte">
+
+                    <div>
+                        <p>MAKE IT YOUR WAY</p>
+                        <h2>Latte</h2>
+                        <span>$4.80</span>
+                    </div>
+
+                </div>
+
+                <form class="order-form">
+
+                    <fieldset>
+
+                        <legend>Cup Size</legend>
+
+                        <div class="size-options">
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="small">
+                                <span>Small</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="medium" checked>
+                                <span>Medium</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="large">
+                                <span>Large</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <label for="latte-milk">Milk Type</label>
+
+                    <select id="latte-milk" name="milk">
+                        <option>Whole Milk</option>
+                        <option>Lactose-Free Milk</option>
+                        <option>Oat Milk</option>
+                        <option>Almond Milk</option>
+                        <option>Soy Milk</option>
+                        <option>No Milk</option>
+                    </select>
+
+                    <label for="latte-sugar">Sugar Type</label>
+
+                    <select id="latte-sugar" name="sugar">
+                        <option>No Sugar</option>
+                        <option>White Sugar</option>
+                        <option>Brown Sugar</option>
+                        <option>Sweetener</option>
+                    </select>
+
+                    <fieldset>
+
+                        <legend>Sugar Quantity</legend>
+
+                        <div class="sugar-options">
+
+                            <label>
+                                <input type="radio" name="quantity" value="0" checked>
+                                <span>0</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="1">
+                                <span>1</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="2">
+                                <span>2</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="3">
+                                <span>3</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="4">
+                                <span>4</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <a href="#cart-preview" class="add-cart">
+                        Add to Cart — $4.80
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-modal" id="mocha-order">
+
+            <a href="#menu" class="modal-overlay"
+               aria-label="Close order"></a>
+
+            <div class="modal-content">
+
+                <a href="#menu" class="modal-close"
+                   aria-label="Close order">&times;</a>
+
+                <div class="modal-heading">
+
+                    <img src="images/mocha.png" alt="Mocha">
+
+                    <div>
+                        <p>MAKE IT YOUR WAY</p>
+                        <h2>Mocha</h2>
+                        <span>$5.20</span>
+                    </div>
+
+                </div>
+
+                <form class="order-form">
+
+                    <fieldset>
+
+                        <legend>Cup Size</legend>
+
+                        <div class="size-options">
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="small">
+                                <span>Small</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="medium" checked>
+                                <span>Medium</span>
+                            </label>
+
+                            <label class="size-option">
+                                <input type="radio" name="size" value="large">
+                                <span>Large</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <label for="mocha-milk">Milk Type</label>
+
+                    <select id="mocha-milk" name="milk">
+                        <option>Whole Milk</option>
+                        <option>Lactose-Free Milk</option>
+                        <option>Oat Milk</option>
+                        <option>Almond Milk</option>
+                        <option>Soy Milk</option>
+                        <option>No Milk</option>
+                    </select>
+
+                    <label for="mocha-sugar">Sugar Type</label>
+
+                    <select id="mocha-sugar" name="sugar">
+                        <option>No Sugar</option>
+                        <option>White Sugar</option>
+                        <option>Brown Sugar</option>
+                        <option>Sweetener</option>
+                    </select>
+
+                    <fieldset>
+
+                        <legend>Sugar Quantity</legend>
+
+                        <div class="sugar-options">
+
+                            <label>
+                                <input type="radio" name="quantity" value="0" checked>
+                                <span>0</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="1">
+                                <span>1</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="2">
+                                <span>2</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="3">
+                                <span>3</span>
+                            </label>
+
+                            <label>
+                                <input type="radio" name="quantity" value="4">
+                                <span>4</span>
+                            </label>
+
+                        </div>
+
+                    </fieldset>
+
+                    <a href="#cart-preview" class="add-cart">
+                        Add to Cart — $5.20
+                    </a>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <section class="coffee-modal" id="cart-preview">
+
+            <a href="#menu" class="modal-overlay"
+               aria-label="Close cart"></a>
+
+            <div class="modal-content cart-preview">
+
+                <a href="#menu" class="modal-close"
+                   aria-label="Close cart">&times;</a>
+
+                <div class="cart-symbol">&#9749;</div>
+
+                <h2>Your Coffee, Your Way.</h2>
+
+                <p>
+                    This is a preview of our ordering experience.
+                    Online ordering is coming soon.
+                </p>
+
+                <a href="#menu" class="add-cart">
+                    Continue Exploring
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-about">
+
+                    <a href="index.html" class="footer-logo">
+                        VELVET<span>COFFEE</span>
+                    </a>
+
+                    <p>
+                        Good coffee. Warm moments.
+                        Beautiful memories.
+                    </p>
+
+                    <div class="footer-socials">
+                        <a href="https://www.instagram.com/">Instagram</a>
+                        <a href="https://www.facebook.com/">Facebook</a>
+                    </div>
+
+                </div>
+
+                <div class="footer-links">
+
+                    <h3>Quick Links</h3>
+
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="coffee.html">Our Coffee</a></li>
+                        <li><a href="offer.html">Special Offer</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+
+                </div>
+
+                <div class="footer-hours">
+
+                    <h3>Opening Hours</h3>
+
+                    <p>Monday - Friday</p>
+                    <span>08:00 - 20:00</span>
+
+                    <p>Saturday - Sunday</p>
+                    <span>09:00 - 21:00</span>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Velvet Coffee. All rights reserved.</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

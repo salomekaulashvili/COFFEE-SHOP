@@ -1,0 +1,449 @@
+@use 'footer';
+@use 'coffee';
+@use 'offer';
+@use 'contact';
+@use 'modal';
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&display=swap');
+
+$cream: #f7f1e8;
+$caramel: #d9b99b;
+$coffee: #70452f;
+$espresso: #2b1b16;
+$white: #ffffff;
+
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: $cream;
+    color: $espresso;
+    font-family: 'DM Sans', sans-serif;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+.container {
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+.header {
+    width: 100%;
+    background-color: rgba($cream, 0.97);
+    position: relative;
+    z-index: 100;
+    box-shadow: 0 2px 20px rgba($espresso, 0.04);
+
+    .header-content {
+        min-height: 90px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .logo {
+        font-family: 'Playfair Display', serif;
+        font-size: 26px;
+        font-weight: 700;
+        white-space: nowrap;
+        letter-spacing: -1px;
+
+        span {
+            color: $coffee;
+        }
+    }
+
+    .nav-list {
+        display: flex;
+        align-items: center;
+        gap: 38px;
+
+        a {
+            position: relative;
+            display: inline-block;
+            padding: 8px 0;
+            font-size: 14px;
+            font-weight: 600;
+            transition: color 0.3s ease;
+
+            &::after {
+                content: "";
+                position: absolute;
+                bottom: 0;
+                left: 0;
+                width: 0;
+                height: 2px;
+                background-color: $coffee;
+                transition: width 0.3s ease;
+            }
+
+            &:hover {
+                color: $coffee;
+            }
+
+            &:hover::after,
+            &:focus-visible::after {
+                width: 100%;
+            }
+        }
+    }
+}
+
+.burger {
+    display: none;
+    width: 36px;
+    height: 30px;
+    border: none;
+    background: transparent;
+    flex-direction: column;
+    justify-content: center;
+    gap: 6px;
+    z-index: 110;
+
+    span {
+        display: block;
+        width: 100%;
+        height: 3px;
+        background-color: $espresso;
+        border-radius: 5px;
+        transition: transform 0.3s ease,
+                    opacity 0.3s ease;
+    }
+
+    &.active {
+        span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+
+        span:nth-child(2) {
+            opacity: 0;
+        }
+
+        span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+    }
+}
+
+.hero {
+    min-height: 650px;
+    padding: 80px 0;
+    background: linear-gradient(
+        120deg,
+        #f7f1e8,
+        #ead6c2
+    );
+    overflow: hidden;
+
+    .hero-content {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 55px;
+    }
+
+    .hero-text {
+        flex: 1;
+        min-width: 0;
+        animation: fadeUp 1s ease both;
+    }
+
+    .hero-subtitle {
+        color: $coffee;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 3px;
+        margin-bottom: 24px;
+    }
+
+    h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: clamp(42px, 5vw, 76px);
+        font-weight: 600;
+        line-height: 1.15;
+        margin-bottom: 28px;
+
+        span {
+            display: block;
+            color: $coffee;
+            font-style: italic;
+        }
+    }
+
+    .hero-description {
+        max-width: 440px;
+        font-size: 16px;
+        line-height: 1.9;
+        color: #65534a;
+        margin-bottom: 35px;
+    }
+
+    .hero-btn {
+        @include flex-center;
+        display: inline-flex;
+        padding: 17px 32px;
+        border-radius: 40px;
+        background-color: $coffee;
+        color: $white;
+        font-weight: 600;
+        font-size: 14px;
+        transition: transform 0.3s ease,
+                    background-color 0.3s ease,
+                    box-shadow 0.3s ease;
+
+        &:hover {
+            background-color: $espresso;
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba($coffee, 0.25);
+        }
+    }
+
+    .hero-image {
+        flex: 1;
+        min-width: 0;
+        height: 490px;
+        border-radius: 220px 220px 20px 20px;
+        background-image: url('../images/hero-coffee.jpg');
+        background-size: cover;
+        background-position: center;
+        box-shadow: 18px 18px 0 rgba($coffee, 0.12);
+        animation: fadeIn 1.3s ease both;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 992px) {
+    .header {
+        .header-content {
+            min-height: 80px;
+        }
+
+        .nav-list {
+            gap: 20px;
+
+            a {
+                font-size: 13px;
+            }
+        }
+
+        .logo {
+            font-size: 22px;
+        }
+    }
+
+    .hero {
+        padding: 65px 0;
+
+        .hero-content {
+            gap: 30px;
+        }
+
+        .hero-image {
+            height: 400px;
+        }
+
+        .hero-description {
+            font-size: 14px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        .header-content {
+            min-height: 75px;
+        }
+
+        .nav {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: $cream;
+            max-height: 0;
+            overflow: hidden;
+            visibility: hidden;
+            transition: max-height 0.4s ease,
+                        visibility 0.4s ease;
+            box-shadow: 0 10px 20px rgba($espresso, 0.08);
+
+            &.open {
+                max-height: 350px;
+                visibility: visible;
+            }
+        }
+
+        .nav-list {
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            padding: 30px 20px;
+
+            a {
+                font-size: 16px;
+            }
+        }
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    .hero {
+        padding: 65px 0;
+
+        .hero-content {
+            flex-direction: column;
+            text-align: center;
+            gap: 50px;
+        }
+
+        .hero-text,
+        .hero-image {
+            width: 100%;
+            flex: auto;
+        }
+
+        .hero-subtitle {
+            font-size: 11px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 8vw, 60px);
+        }
+
+        .hero-description {
+            margin: 0 auto 30px;
+        }
+
+        .hero-image {
+            width: 85%;
+            height: 420px;
+            border-radius: 200px 200px 20px 20px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        width: 92%;
+    }
+
+    .header .logo {
+        font-size: 21px;
+    }
+
+    .hero {
+        padding: 55px 0;
+
+        h1 {
+            font-size: 42px;
+        }
+
+        .hero-subtitle {
+            letter-spacing: 1.5px;
+        }
+
+        .hero-description {
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        .hero-btn {
+            padding: 15px 25px;
+            font-size: 13px;
+        }
+
+        .hero-image {
+            width: 90%;
+            height: 330px;
+            box-shadow: 10px 10px 0 rgba($coffee, 0.12);
+        }
+    }
+}
+
+@media (max-width: 350px) {
+    .header .logo {
+        font-size: 18px;
+    }
+
+    .burger {
+        width: 30px;
+    }
+
+    .hero {
+        h1 {
+            font-size: 34px;
+        }
+
+        .hero-image {
+            width: 95%;
+            height: 270px;
+        }
+
+        .hero-subtitle {
+            font-size: 10px;
+            letter-spacing: 1px;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

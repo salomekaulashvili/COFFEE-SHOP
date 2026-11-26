@@ -1,0 +1,482 @@
+$cream: #f7f1e8;
+$caramel: #d9b99b;
+$coffee: #70452f;
+$espresso: #2b1b16;
+
+.coffee-page-hero {
+    padding: 85px 0;
+    background: linear-gradient(135deg, #ead6c2, #f7f1e8);
+    text-align: center;
+
+    p {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 15px;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        color: $coffee;
+        margin-bottom: 25px;
+
+        &::before,
+        &::after {
+            content: "";
+            width: 35px;
+            height: 1px;
+            background-color: $coffee;
+        }
+    }
+
+    h1 {
+        font-family: 'Playfair Display', serif;
+        font-size: 65px;
+        font-weight: 600;
+        color: $espresso;
+        margin-bottom: 20px;
+
+        span {
+            color: $coffee;
+            font-style: italic;
+        }
+    }
+
+    .container > div {
+        color: $coffee;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+}
+
+.coffee-section {
+    padding: 80px 0 100px;
+    background-color: $cream;
+
+    .coffee-heading {
+        text-align: center;
+        margin-bottom: 120px;
+
+        > p {
+            font-size: 11px;
+            letter-spacing: 3px;
+            font-weight: 600;
+            color: $coffee;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            font-weight: 600;
+            color: $espresso;
+            margin-bottom: 20px;
+
+            span {
+                color: $coffee;
+                font-style: italic;
+            }
+
+            &::after {
+                content: "";
+                display: block;
+                width: 50px;
+                height: 2px;
+                background-color: $caramel;
+                margin: 20px auto 0;
+            }
+        }
+
+        .coffee-description {
+            font-size: 15px;
+            line-height: 1.8;
+            color: $coffee;
+        }
+    }
+
+    .coffee-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 25px;
+    }
+
+    .coffee-card {
+        position: relative;
+        padding: 125px 22px 30px;
+        border-radius: 150px 150px 25px 25px;
+        text-align: center;
+        cursor: pointer;
+        transition: transform 0.4s ease,
+                    box-shadow 0.4s ease;
+
+        &:nth-child(1) {
+            background-color: #e6cbb2;
+        }
+
+        &:nth-child(2) {
+            background-color: #eaded0;
+        }
+
+        &:nth-child(3) {
+            background-color: #dfc0a5;
+        }
+
+        &:nth-child(4) {
+            background-color: #d3b39d;
+        }
+
+        > img {
+            position: absolute;
+            top: -85px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 95%;
+            height: 210px;
+            object-fit: contain;
+            transition: transform 0.4s ease;
+        }
+
+        &:hover,
+        &:focus-within {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba($espresso, 0.15);
+
+            > img {
+                transform: translateX(-50%) scale(1.08);
+            }
+        }
+
+        .coffee-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            h3 {
+                font-family: 'Playfair Display', serif;
+                font-size: 27px;
+                color: $espresso;
+                margin-bottom: 15px;
+            }
+
+            p {
+                min-height: 75px;
+                font-size: 14px;
+                line-height: 1.7;
+                color: $coffee;
+                margin-bottom: 15px;
+            }
+
+            .coffee-price {
+                font-size: 22px;
+                font-weight: 600;
+                color: $espresso;
+
+                &::before {
+                    content: "";
+                    display: block;
+                    width: 30px;
+                    height: 1px;
+                    background-color: $coffee;
+                    margin: 0 auto 12px;
+                }
+            }
+        }
+
+        .coffee-order-btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 25px;
+            border: 1px solid $coffee;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 13px;
+            color: $cream;
+            background-color: $coffee;
+            transition: 0.3s ease;
+
+            &:hover {
+                background-color: $espresso;
+                border-color: $espresso;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                inset: -110px 0 0;
+                z-index: 1;
+                border-radius: 150px 150px 25px 25px;
+            }
+        }
+
+        .coffee-card-link {
+            position: absolute;
+            inset: -110px 0 0;
+            z-index: 1;
+            border-radius: inherit;
+        }
+
+        .coffee-order-btn:focus-visible,
+        .coffee-card-link:focus-visible {
+            outline: 2px solid $coffee;
+            outline-offset: 4px;
+        }
+    }
+}
+
+.coffee-note {
+    padding: 70px 0;
+    background-color: #ead6c2;
+    text-align: center;
+
+    p {
+        font-size: 11px;
+        letter-spacing: 3px;
+        font-weight: 600;
+        color: $coffee;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        font-family: 'Playfair Display', serif;
+        font-size: 45px;
+        color: $espresso;
+        margin-bottom: 20px;
+
+        span {
+            font-style: italic;
+            color: $coffee;
+        }
+    }
+
+    .container > div {
+        max-width: 550px;
+        margin: 0 auto 25px;
+        font-size: 15px;
+        line-height: 1.8;
+        color: $coffee;
+    }
+
+    a {
+        display: inline-block;
+        padding: 14px 30px;
+        border: 1px solid $coffee;
+        border-radius: 30px;
+        color: $coffee;
+        text-decoration: none;
+        font-size: 14px;
+        transition: 0.3s ease;
+
+        &:hover {
+            background-color: $coffee;
+            color: $cream;
+        }
+    }
+}
+
+@media (max-width: 1200px) {
+
+    .coffee-section {
+
+        .coffee-grid {
+            gap: 18px;
+        }
+
+        .coffee-card {
+            padding: 115px 15px 25px;
+
+            > img {
+                height: 195px;
+            }
+
+            .coffee-info h3 {
+                font-size: 24px;
+            }
+        }
+    }
+}
+
+@media (max-width: 992px) {
+
+    .coffee-page-hero {
+        padding: 65px 0;
+
+        h1 {
+            font-size: 52px;
+        }
+    }
+
+    .coffee-section {
+
+        .coffee-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 120px 30px;
+        }
+
+        .coffee-card {
+            padding: 150px 25px 35px;
+
+            > img {
+                height: 250px;
+                top: -100px;
+            }
+
+            .coffee-info {
+
+                h3 {
+                    font-size: 30px;
+                }
+
+                p {
+                    min-height: 50px;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 768px) {
+
+    .coffee-page-hero h1 {
+        font-size: 45px;
+    }
+
+    .coffee-section {
+        padding: 60px 0;
+
+        .coffee-heading h2 {
+            font-size: 38px;
+        }
+
+        .coffee-grid {
+            gap: 100px 20px;
+        }
+
+        .coffee-card {
+            padding: 110px 15px 25px;
+
+            > img {
+                height: 200px;
+                top: -90px;
+            }
+
+            .coffee-info h3 {
+                font-size: 25px;
+            }
+
+            .coffee-card-link,
+            .coffee-order-btn::after {
+                top: -95px;
+            }
+        }
+    }
+
+    .coffee-note {
+        padding: 50px 0;
+
+        h2 {
+            font-size: 35px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+
+    .coffee-page-hero {
+        padding: 45px 0;
+
+        p {
+            font-size: 9px;
+            letter-spacing: 1px;
+            gap: 8px;
+
+            &::before,
+            &::after {
+                width: 15px;
+                flex-shrink: 0;
+            }
+        }
+
+        h1 {
+            font-size: 35px;
+        }
+    }
+
+    .coffee-section {
+        padding: 45px 0;
+
+        .coffee-heading {
+            margin-bottom: 110px;
+
+            h2 {
+                font-size: 32px;
+            }
+        }
+
+        .coffee-grid {
+            grid-template-columns: 1fr;
+            gap: 115px;
+        }
+
+        .coffee-card {
+            width: 100%;
+            max-width: 340px;
+            margin: 0 auto;
+            padding: 140px 25px 30px;
+
+            > img {
+                height: 240px;
+                top: -100px;
+            }
+
+            .coffee-info h3 {
+                font-size: 28px;
+            }
+
+            .coffee-card-link,
+            .coffee-order-btn::after {
+                top: -110px;
+            }
+        }
+    }
+}
+
+@media (max-width: 350px) {
+
+    .coffee-page-hero h1 {
+        font-size: 29px;
+    }
+
+    .coffee-section {
+
+        .coffee-heading h2 {
+            font-size: 28px;
+        }
+
+        .coffee-card {
+            padding: 115px 15px 25px;
+
+            > img {
+                height: 205px;
+                top: -90px;
+            }
+
+            .coffee-card-link,
+            .coffee-order-btn::after {
+                top: -95px;
+            }
+        }
+    }
+
+    .coffee-note h2 {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .coffee-section .coffee-card,
+    .coffee-section .coffee-card > img,
+    .coffee-order-btn,
+    .coffee-note a {
+        transition: none;
+    }
+}
